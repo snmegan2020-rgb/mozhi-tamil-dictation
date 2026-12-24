@@ -1,0 +1,6 @@
+{
+  "name": "Mozhi — Voice to Tamil Script Converter",
+  "description": "Desktop real-time Tamil voice dictation, audio transcription, and phonetic Tanglish-to-Tamil script converter.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
